@@ -301,10 +301,6 @@ class ToolHubTests(unittest.TestCase):
         self.assertEqual("timeout", result["kind"])
         self.assertEqual(["Madrid"], handler_calls)
 
-    def test_benchmark_contains_twenty_cases(self) -> None:
-        report = evaluate(self.registry)
-        self.assertEqual(20, report["query_count"])
-
     def test_message_request_ranks_the_send_tool_first(self) -> None:
         candidates = discover(
             self.registry,
@@ -313,6 +309,9 @@ class ToolHubTests(unittest.TestCase):
         )
         self.assertEqual("send_message", candidates[0]["name"])
 
+    def test_benchmark_contains_twenty_cases(self) -> None:
+        report = evaluate(self.registry)
+        self.assertEqual(20, report["query_count"])
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
