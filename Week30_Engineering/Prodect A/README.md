@@ -6,7 +6,7 @@ I built a small local web app so a school team can see how an AI tool hub works.
 
 From the Week30_Engineering folder:
 
-    python "Prodect A/app.py"
+    python "Product A/app.py"
 
 Open http://127.0.0.1:8030. Stop it with Ctrl+C. It uses Python's standard library and fixed mock data.
 
